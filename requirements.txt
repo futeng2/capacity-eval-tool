@@ -1,0 +1,7 @@
+streamlit
+pandas
+python-docx
+beautifulsoup4
+lxml
+plotly
+openpyxl
