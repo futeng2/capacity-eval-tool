@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 # -*- coding: utf-8 -*-
 """
-湖南电信中兴5GC核心网容量评估工具 - Streamlit界面
+5GC核心网容量评估工具 - Streamlit界面
 """
 
 import streamlit as st
@@ -14,7 +14,7 @@ import io
 
 # 设置页面配置
 st.set_page_config(
-    page_title="湖南电信中兴5GC核心网容量评估工具",
+    page_title="5GC核心网容量评估工具",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="expanded"
@@ -166,7 +166,7 @@ def convert_results_to_dataframe(capacity_results, license_data):
 
 def main():
     # 页面标题
-    st.title("📊 湖南电信中兴5GC核心网容量评估工具")
+    st.title("📊 5GC核心网容量评估工具")
     st.markdown("---")
 
     # ============ 侧边栏配置 ============
